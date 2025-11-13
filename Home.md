@@ -20,6 +20,10 @@ React's state management enables interactive user interfaces by providing compon
 >
 >The total number of sculptures is displayed along with the current position, providing a clear, step-by-step browsing experience through the list stored in the sculptureList data array.
 
+## Render
+
+![alt](url)
+
 ## State Management
 
 ### useState Hook
