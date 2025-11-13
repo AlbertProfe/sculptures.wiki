@@ -1,6 +1,11 @@
 Welcome to the sculptures wiki!
 
+
 # React Sculptures: Hooks and State Management
+
+## Summary
+
+- [State: A Component's Memory](https://react.dev/learn/state-a-components-memory#when-a-regular-variable-isnt-enough)
 
 React's state management enables interactive user interfaces by providing components with their own persistent, updatable data. The `useState` hook is the primary tool for this in function components.
 
@@ -12,8 +17,7 @@ React's state management enables interactive user interfaces by providing compon
 >
 >The total number of sculptures is displayed along with the current position, providing a clear, step-by-step browsing experience through the list stored in the sculptureList data array.
 
-
----
+## tate Management
 
 ### useState Hook
 
@@ -29,7 +33,7 @@ const [page, setPage] = useState("sculpture-page");`
 ```
 - Whenever `setPage` changes the value, the component re-renders with the new state.
 
----
+
 
 ### State Management in Component Structure
 
@@ -38,23 +42,23 @@ Our app example maintains current page selection by storing the page key in Reac
 - Button clicks call `setCurrentPage` with a new value, triggering a re-render that shows the chosen child component.
 - Central state management in the parent ensures coordinated navigation and UI updates.
 
----
+
 
 ### Props
 
 - Props allow data to flow from parent to child components.
 - Parent components can pass functions as props for child-to-parent communication, e.g., adding or removing items, updating parent state.
 
----
+
 
 ### Conditional Rendering
 
 - Components can selectively render children or UI fragments based on current state values.
 - In our app, the dispatcher uses a switch on `currentPage` to choose which component is visible.
 
----
 
-### Quick Summary Table
+
+##  Summary Table
 
 | Concept              | Description                                                | Example                             |
 |----------------------|-----------------------------------------------------------|-------------------------------------|
