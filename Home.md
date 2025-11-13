@@ -58,9 +58,9 @@ Your app example maintains current page selection by storing the page key in Rea
 
 ### Example Patterns
 
-- Multiple state hooks can track different values (e.g., selected sculpture and form dialogs)[web:13].
-- State can be initialized from props—use `useEffect` if you want to update state when props change[web:12][web:14].
-- For complex UI, lift shared state to a common parent or use React Context[web:13][web:18].
+- Multiple state hooks can track different values (e.g., selected sculpture and form dialogs).
+- State can be initialized from props—use `useEffect` if you want to update state when props change.
+- For complex UI, lift shared state to a common parent or use React Context.
 
 ---
 
