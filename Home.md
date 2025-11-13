@@ -33,7 +33,7 @@ const [page, setPage] = useState("sculpture-page");`
 
 ### State Management in Component Structure
 
-Your app example maintains current page selection by storing the page key in React state, then rendering a page-specific component according to its value.
+Our app example maintains current page selection by storing the page key in React state, then rendering a page-specific component according to its value.
 
 - Button clicks call `setCurrentPage` with a new value, triggering a re-render that shows the chosen child component.
 - Central state management in the parent ensures coordinated navigation and UI updates.
@@ -50,7 +50,7 @@ Your app example maintains current page selection by storing the page key in Rea
 ### Conditional Rendering
 
 - Components can selectively render children or UI fragments based on current state values.
-- In your app, the dispatcher uses a switch on `currentPage` to choose which component is visible.
+- In our app, the dispatcher uses a switch on `currentPage` to choose which component is visible.
 
 ---
 
