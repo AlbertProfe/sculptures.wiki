@@ -1,8 +1,17 @@
 Welcome to the sculptures wiki!
 
-# React: Summary of Hooks and State Management
+# React Sculptures: Hooks and State Management
 
 React's state management enables interactive user interfaces by providing components with their own persistent, updatable data. The `useState` hook is the primary tool for this in function components.
+
+> Our React app displays a gallery of sculptures using a simple interactive component. 
+>
+> It shows each sculpture’s image, name, artist, year, and description, allowing users to click a “Next” button to advance through the gallery. 
+>
+> The component **tracks which sculpture is currently visible using the useState hook and updates the view each time the user clicks the button**.
+>
+>The total number of sculptures is displayed along with the current position, providing a clear, step-by-step browsing experience through the list stored in the sculptureList data array.
+
 
 ---
 
