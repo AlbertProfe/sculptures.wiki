@@ -8,15 +8,17 @@ React's state management enables interactive user interfaces by providing compon
 
 ### useState Hook
 
-- `useState` lets a function component store a value and re-render whenever it changes[web:13][web:17].
+- `useState` lets a function component store a value and re-render whenever it changes.
 - It returns an array with two elements:
   - The current value of state.
   - A function to update that value and trigger a re-render[web:15][web:13].
 
 **Example:**
-const [page, setPage] = useState("sculpture-page");
 
-- Whenever `setPage` changes the value, the component re-renders with the new state[web:13][web:17].
+``` js
+const [page, setPage] = useState("sculpture-page");`
+```
+- Whenever `setPage` changes the value, the component re-renders with the new state.
 
 ---
 
@@ -25,20 +27,20 @@ const [page, setPage] = useState("sculpture-page");
 Your app example maintains current page selection by storing the page key in React state, then rendering a page-specific component according to its value.
 
 - Button clicks call `setCurrentPage` with a new value, triggering a re-render that shows the chosen child component.
-- Central state management in the parent ensures coordinated navigation and UI updates[web:17][web:18].
+- Central state management in the parent ensures coordinated navigation and UI updates.
 
 ---
 
 ### Props
 
 - Props allow data to flow from parent to child components.
-- Parent components can pass functions as props for child-to-parent communication, e.g., adding or removing items, updating parent state[web:17].
+- Parent components can pass functions as props for child-to-parent communication, e.g., adding or removing items, updating parent state.
 
 ---
 
 ### Conditional Rendering
 
-- Components can selectively render children or UI fragments based on current state values[web:17].
+- Components can selectively render children or UI fragments based on current state values.
 - In your app, the dispatcher uses a switch on `currentPage` to choose which component is visible.
 
 ---
