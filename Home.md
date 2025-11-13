@@ -67,15 +67,14 @@ Our app example maintains current page selection by storing the page key in Reac
 | Props                | Passes data or functions down to child components         | `<SculpturesPage />`                |
 | Conditional Render   | Renders different UI based on the state                   | `dispatcherPage()` function         |
 
----
 
-### Example Patterns
+
+## Example Patterns
 
 - Multiple state hooks can track different values (e.g., selected sculpture and form dialogs).
 - State can be initialized from props—use `useEffect` if you want to update state when props change.
 - For complex UI, lift shared state to a common parent or use React Context.
 
----
 
 
 
