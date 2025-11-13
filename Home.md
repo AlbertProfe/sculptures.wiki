@@ -22,7 +22,7 @@ React's state management enables interactive user interfaces by providing compon
 
 ## Render
 
-![alt](url)
+![Sculptures Page render](https://raw.githubusercontent.com/AlbertProfe/sculptures/refs/heads/main/docs/sculpturesPage.png)
 
 ## State Management
 
