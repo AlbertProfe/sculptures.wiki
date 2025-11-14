@@ -11,16 +11,24 @@ setPerson({
 
 The `useState` hook stores an object (`person`) representing the state.
 
-The spread operator (...person) creates a shallow copy of the current person object and places its properties in a new object.
+The `spread` operator (`...person`) creates a shallow copy of the current person object and places its properties in a new object.
 
-The next line, lastName: e.target.value, overwrites just the lastName property in that new object with the latest form input value.
+The next line, `lastName: e.target.value`, **overwrites** just the `lastName` property in that new object with the latest form input value.
 
-This new object is then passed to setPerson, so React’s state is updated with a fresh object reference, ensuring React properly detects changes and triggers a re-render.​
+This new object is then passed to `setPerson`, so _React’s state is updated with a fresh object reference_, ensuring React properly detects changes and triggers a re-render.​
 
-> **Immutability**: This approach avoids modifying the original object in state, preserving past state values and preventing bugs that come from direct mutations, which React cannot track efficiently.​
+> **Immutability**: This approach avoids modifying the original object in state, preserving past state values and preventing bugs that come from direct mutations, which React cannot **track** efficiently.​
 
 ### Why Not Mutate Directly?
-If you did person.lastName = e.target.value; setPerson(person);, React might not re-render as expected, since the object reference hasn’t changed. Immutability ensures state updates are traceable and reliable, which is critical for React's rendering engine.​
+
+If we did:
+
+```js
+person.lastName = e.target.value; 
+setPerson(person);
+```
+
+React might not re-render as expected, since the object reference hasn’t changed. Immutability ensures state updates are traceable and reliable, which is critical for React's rendering engine.​
 
 ### What is the mechanism for `lastName: e.target.value`?
 It overwrites just the lastName property in that new object with the latest form input value.
@@ -40,7 +48,7 @@ setPerson({
 });
 ```
 
-is due to how JavaScript object literals handle property assignment and overwriting.
+is due to how `JavaScript` _object literals_ handle property assignment and **overwriting**.
 
 #### Explanation
 
