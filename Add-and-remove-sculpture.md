@@ -121,7 +121,7 @@ The `SculpturesAdd` component manages a **form for adding new sculptures to a li
 | List Rendering     | Maps `sculptures` array to `<li>` elements showing index, name, and artist                          |
 | React Principles   | Demonstrates controlled components, immutable updates, list rendering, and separation of concerns |
 
-## Code compoment
+## Code component
 
 ```js
 import { useState } from "react";
