@@ -79,6 +79,28 @@ is due to how `JavaScript` _object literals_ handle property assignment and **ov
 
 - [Updating Arrays in State](https://react.dev/learn/updating-arrays-in-state)
 
+
+## How It Works
+
+```js
+setArtists([
+  ...artists,
+  { id: nextId++, name: name }
+]);
+```
+
+It works as follows:
+
+- `artists` is an array stored in React state using `useState`.
+- The spread operator (`...artists`) creates a shallow copy of the existing array.
+- A new object representing an artist `{ id: nextId++, name: name }` is appended to this copied array.
+- `setArtists` then replaces the old state with this new array.
+- This pattern avoids mutating the original array directly, preserving React's state immutability principle.
+- By creating a new array with the added item, React detects the state change and triggers the component to re-render with the updated list.
+
+This is the standard immutable approach to adding an item to an array state in React.
+
+
 # Add a sculpture
 
 
