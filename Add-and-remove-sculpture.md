@@ -73,4 +73,10 @@ is due to how `JavaScript` _object literals_ handle property assignment and **ov
 > This pattern immutably updates an object by cloning it and replacing just the desired property (`lastName`) with a new value in one concise expression. It leverages JavaScript's behavior where later properties in object literals overwrite earlier ones.
 
 
+# Updating a immutable Array
 
+
+# Add a sculpture
+
+
+# Remove a sculpture
