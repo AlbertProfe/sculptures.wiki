@@ -18,6 +18,19 @@
 - When the “Next” button is pressed, the index state increases, and the next sculpture’s information is shown to the user.
 - All sculpture data is sourced from the `sculptureList` array imported from a data module, making it easy to update or swap out content.
 
+```mermaid
+flowchart TD
+    A["User clicks 'Next' button"] --> B["handleClick function"]
+    B --> C["Calls setIndex(index + 1)"]
+    C --> D["React schedules re-render"]
+    D --> E["Component Render Phase"]
+    E --> F["Reads sculptureList[index]"]
+    F --> G["Returns updated UI with new sculpture"]
+    G --> H["React updates DOM"]
+    H --> I["User sees new sculpture on screen"]
+
+```
+
 ## Code
 
 ```js
