@@ -1,5 +1,7 @@
 # Updating a immutable object
 
+- [Updating Objects in State](https://react.dev/learn/updating-objects-in-state)
+
 ## How It Works
 
 ```js
@@ -75,6 +77,7 @@ is due to how `JavaScript` _object literals_ handle property assignment and **ov
 
 # Updating a immutable Array
 
+- [Updating Arrays in State](https://react.dev/learn/updating-arrays-in-state)
 
 # Add a sculpture
 
