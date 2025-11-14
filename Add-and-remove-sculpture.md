@@ -103,9 +103,13 @@ This is the standard immutable approach to adding an item to an array state in R
 
 # Add a sculpture
 
+## Summary
+
 The `SculpturesAdd` component manages a **form for adding new sculptures to a list** rendered on the page. 
 
 > It uses React's `useState` hook twice—once to track the current sculpture being entered (`sculpture` state) and once to maintain the full list of `sculptures` (sculptures state) initialized from an imported `sculptureList` array.
+
+## Used tools table
 
 | Aspect              | Description                                                                                           |
 |---------------------|---------------------------------------------------------------------------------------------------|
@@ -117,6 +121,7 @@ The `SculpturesAdd` component manages a **form for adding new sculptures to a li
 | List Rendering     | Maps `sculptures` array to `<li>` elements showing index, name, and artist                          |
 | React Principles   | Demonstrates controlled components, immutable updates, list rendering, and separation of concerns |
 
+## Code compoment
 
 ```js
 import { useState } from "react";
