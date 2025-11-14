@@ -1,1 +1,48 @@
 # Add and remove sculpture
+
+
+
+What is the mechanism for `lastName: e.target.value`?
+It overwrites just the lastName property in that new object with the latest form input value.
+
+The mechanism behind the line
+
+```js
+lastName: e.target.value
+```
+
+in the context of
+
+```js
+setPerson({
+  ...person,
+  lastName: e.target.value
+});
+```
+
+is due to how JavaScript object literals handle property assignment and overwriting.
+
+### Explanation
+
+1. **Spread Operator Creates a Shallow Copy:**
+  - The `...person` syntax extracts all enumerable own properties from the existing `person` object and copies them into a new object.
+  - This means the new object initially has all the same properties and values as `person`.
+  - A shallow copy creates a new object copying only the first-level properties:
+    - Nested objects inside still reference the original data, not duplicated.
+2. **Property Overwriting in Object Literals:**
+  - In JavaScript, when defining an object literal, if the same property key appears multiple times, **the last occurrence takes precedence** and overwrites any previous ones.
+  - In this case, the property `lastName` appears inside the spread (`...person`) and again explicitly as `lastName: e.target.value`.
+3. **Resulting Object:**
+  - The newly created object will contain all properties from `person`.
+  - Then, the `lastName` property is set to the value of `e.target.value`, overwriting the original value from the spread.
+  - This effectively creates a new object with just the `lastName` property changed.
+4. **Why Order Matters:**
+  - Placing spread first and the property last ensures the property overwrites the copied value.
+  - Reversing the order would cause the overwrite to be discarded because the later spread would overwrite your changes.
+
+
+
+> This pattern immutably updates an object by cloning it and replacing just the desired property (`lastName`) with a new value in one concise expression. It leverages JavaScript's behavior where later properties in object literals overwrite earlier ones.
+
+
+
