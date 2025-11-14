@@ -4,12 +4,16 @@
 > The `SculpturesPage` component presents a simple and interactive gallery for browsing a collection of sculptures.
 
 ## Features
-- Shows information about a single sculpture, including its name, artist, year, image, and a short description.
-- Displays the current position in the gallery and the total number of sculptures, helping you track where you are in the sequence.
-- Provides a “Next” button to advance through the sculpture list; clicking the button updates the displayed content to the next item.
-- The view is always up to date with the currently selected sculpture’s details thanks to React’s state ensuring immediate UI updates.
+- Shows information about a single sculpture, including:
+  - its name,
+  - artist,
+  - year
+  - image
+  - and a short description.
+- **Displays** the current position in the gallery and the total number of sculptures, helping you track where you are in the sequence.
+- Provides a **“Next”** button to advance through the sculpture list.
 
-**How It Works:**
+**How It Works:** Hook flow
 - The component uses React’s `useState` hook to keep track of the gallery’s current index position.
 - When the “Next” button is pressed, the index state increases, and the next sculpture’s information is shown to the user.
 - All sculpture data is sourced from the `sculptureList` array imported from a data module, making it easy to update or swap out content.
