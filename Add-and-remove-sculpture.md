@@ -233,10 +233,24 @@ export default function SculpturesAdd() {
 
 ## Summary
 
+> The `SculpturesRemove` component allows users to dynamically remove sculptures from a list. It stores the sculptures in local state and renders them in a table format, each with a “Remove” button. 
+
+Clicking this button filters out the corresponding entry immutably, triggering a re-render to update the UI. This demonstrates React’s state management, array filtering techniques, and dynamic rendering with tables.
 
 ## Used tools table
 
+| Aspect           | Description                                                                                       |
+|:---------------- |:------------------------------------------------------------------------------------------------- |
+| State Management | Uses `useState` to hold the sculptures list, initialized with `sculptureList`.                    |
+| Remove Function  | `handleRemove` filters the sculptures array, excluding the one with the matching index.           |
+| Key Prop         | Uses `index` as key inside map; important for list rendering and removal accuracy.                |
+| UI Structure     | Renders sculptures in a `<table>` with rows containing name, artist, year, and a “Remove” button. |
+| React Concepts   | Shows immutable state updates, array filtering, controlled re-rendering after state changes.      |
+| Practical Usage  | Offers a straightforward UI for dynamically managing lists with React state and event handling.   |
+
 ## Screenshot
+
+![alt](https://raw.githubusercontent.com/AlbertProfe/sculptures/refs/heads/main/docs/remove-sculpture.png)
 
 ## Code
 
