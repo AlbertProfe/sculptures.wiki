@@ -225,4 +225,8 @@ export default function SculpturesAdd() {
 
 ```
 
+## Screenshot
+
+![alt](https://raw.githubusercontent.com/AlbertProfe/sculptures/refs/heads/main/docs/add-sculpture.png)
+
 # Remove a sculpture
