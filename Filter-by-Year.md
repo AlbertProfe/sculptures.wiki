@@ -8,6 +8,8 @@
 - Filters the list dynamically whenever the user changes the input year .
 - Displays either the filtered results or a fallback message if no sculptures match the year .
 
+![alt](https://raw.githubusercontent.com/AlbertProfe/sculptures/refs/heads/main/docs/filter-by-year.png)
+
 ## Code
 
 ```js
