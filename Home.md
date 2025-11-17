@@ -28,16 +28,17 @@ React's state management enables interactive user interfaces by providing compon
 
 ### useState Hook
 
-- `useState` lets a function component store a value and re-render whenever it changes.
-- It returns an `array` with two elements `[page, setPage]`:
-  - The current value of `state`: `[page, ...]`.
-  - A function to update that value and trigger a re-render: `[..., setPage]`.
-
-**Example:**
+Example:
 
 ``` js
 const [page, setPage] = useState("sculpture-page");`
 ```
+
+- `useState` lets a function component store a value and re-render whenever it changes.
+- The hook `useState` has a initial value: _"sculpture-page"_, at `... = useState("sculpture-page");``
+- It returns an `array` with two elements `[page, setPage]`:
+  - The current value of `state`: `[page, ...]`.
+  - A function to update that value and trigger a re-render: `[..., setPage]`.
 - Whenever `setPage` changes the value, the component re-renders with the new state.
 
 
