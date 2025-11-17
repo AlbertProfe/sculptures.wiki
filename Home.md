@@ -31,7 +31,7 @@ React's state management enables interactive user interfaces by providing compon
 - `useState` lets a function component store a value and re-render whenever it changes.
 - It returns an `array` with two elements `[page, setPage]`:
   - The current value of `state`: `[page, ...]`.
-  - A function to update that value and trigger a re-render: `[..., setPage]`..
+  - A function to update that value and trigger a re-render: `[..., setPage]`.
 
 **Example:**
 
