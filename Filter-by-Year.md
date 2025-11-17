@@ -1,12 +1,12 @@
 # Filter by Year
 
-> This component lets users filter the sculptures list by year. Users enter a year, and the displayed list updates to show only sculptures created that year.
+> This component lets users _filter the sculptures list by year_. Users enter a year, and the displayed list updates to show only sculptures created that year.
 
 **Key Points**
 
-- Uses useState for both the year filter input and the sculptures list .
-- Filters the list dynamically whenever the user changes the input year .
-- Displays either the filtered results or a fallback message if no sculptures match the year .
+- Uses `useState` for both the year filter input and the `sculptures` list.
+- Filters the list dynamically whenever the user changes the input year.
+- Displays either the filtered results or a **fallback** message if no `sculptures` match the year .
 
 ![alt](https://raw.githubusercontent.com/AlbertProfe/sculptures/refs/heads/main/docs/filter-by-year.png)
 
