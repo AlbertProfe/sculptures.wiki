@@ -122,6 +122,21 @@ The `SculpturesAdd` component manages a **form for adding new sculptures to a li
 | React Principles   | Demonstrates controlled components, immutable updates, list rendering, and separation of concerns |
 | Computed property name | This syntax allows using the value of 'name' as the property name, dynamically updating the correct form field |
 
+**Computed property name**
+
+This syntax allows using the value of 'name' as the property name, dynamically updating the correct form field
+
+```js
+function handleChange(e) {
+    setSculpture({
+      ...sculpture,
+      [e.target.name]: e.target.value,
+    });
+  }
+
+```
+
+
 ## Code component
 
 ```js
