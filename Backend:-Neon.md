@@ -7,6 +7,9 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
 ---
  
 ## 1. Neon project
+
+<img width="1920" height="844" alt="image" src="https://github.com/user-attachments/assets/518dbf38-0fd0-47eb-a736-09453a62130a" />
+
  
 1. In the Neon Console, create a **new project** (Stack-based Auth projects will not work for this guide).
 2. Open **Auth** (Settings → Auth) and click **Enable Neon Auth** (Better Auth).
