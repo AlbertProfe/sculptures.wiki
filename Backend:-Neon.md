@@ -2,6 +2,8 @@
 
 
 - [Neon: The backend for apps](https://neon.com/)
+- [neon-api-rest **branch**](https://github.com/AlbertProfe/sculptures/tree/neon-api-rest)
+
 <img width="1404" height="488" alt="image" src="https://github.com/user-attachments/assets/353dc7c0-0319-40e3-9ce3-0ea426776f7b" />
  
 Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anonymous access** (no sign-in), consumed from a React (Vite) app with `@neondatabase/neon-js`.
