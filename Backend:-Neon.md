@@ -8,7 +8,7 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
  
 ## 1. Neon project
 
-<img width="1920" height="844" alt="image" src="https://github.com/user-attachments/assets/518dbf38-0fd0-47eb-a736-09453a62130a" />
+<img width="1916" height="522" alt="image" src="https://github.com/user-attachments/assets/14e6cd07-35f2-4753-9718-3dbcc354fa22" />
 
  
 1. In the Neon Console, create a **new project** (Stack-based Auth projects will not work for this guide).
@@ -20,19 +20,34 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
    - Copy the **Data API URL**, e.g.
      `https://ep-xxx.apirest.<region>.aws.neon.tech/neondb/rest/v1`
 ## 2. Create the table (Neon SQL Editor)
+
+<img width="1051" height="464" alt="image" src="https://github.com/user-attachments/assets/e3483165-f788-4ca2-add3-c385f8ab21ef" />
+
  
 ```sql
 CREATE TABLE public.sculptures (
-  id serial PRIMARY KEY,
-  title text NOT NULL,
-  artist text,
-  year int
+  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name text NOT NULL,
+  artist text NOT NULL,
+  description text NOT NULL,
+  year integer NOT NULL,
+  location text,
+  url text NOT NULL,
+  alt text NOT NULL
 );
  
-INSERT INTO public.sculptures (title, artist, year) VALUES
-  ('The Thinker', 'Auguste Rodin', 1904),
-  ('David', 'Michelangelo', 1504),
-  ('Christ the Redeemer', 'Paul Landowski', 1931);
+INSERT INTO public.sculptures
+  (name, artist, description, year, location, url, alt)
+VALUES
+  (
+    'Homenaje a la Neurocirugía',
+    'Marta Colvin Andrade',
+    'Although Colvin is predominantly known for abstract themes that allude to pre-Hispanic symbols, this gigantic sculpture, an homage to neurosurgery, is one of her most recognizable public art pieces.',
+    2023,
+    'Oxford Street, 32, London',
+    'https://i.imgur.com/Mx7dA2Y.jpg',
+    'A bronze statue of two crossed hands delicately holding a human brain in their fingertips.'
+  );
  
 -- Let anonymous (no sign-in) requests read the table
 GRANT USAGE ON SCHEMA public TO anonymous;
