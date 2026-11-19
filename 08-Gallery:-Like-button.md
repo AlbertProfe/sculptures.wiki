@@ -5,6 +5,9 @@
 
 ## Summary
 
+<img width="641" height="334" alt="image" src="https://github.com/user-attachments/assets/886a9305-0499-47a1-8a52-835cdd98fc24" />
+<img width="668" height="340" alt="image" src="https://github.com/user-attachments/assets/7c5e4c05-e19d-4d20-ba58-bc41f5a45613" />
+
 - Each sculpture has its own **Like** button, which switches between **Like** and **Unlike**.
 - A line below it shows the result: **You like this sculpture** in bold, or "Not liked yet".
 - Likes are kept **per sculpture**: if you like one, go Next and come back, it is still liked.
