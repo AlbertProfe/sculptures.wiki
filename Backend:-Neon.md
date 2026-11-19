@@ -66,6 +66,10 @@ npm create vite@latest sculptures -- --template react
 cd sculptures
 npm install @neondatabase/neon-js
 ```
+
+<img width="1321" height="703" alt="image" src="https://github.com/user-attachments/assets/4c4999c9-2e3f-4fa5-bf4c-1ebe94bcc7bd" />
+<img width="1325" height="373" alt="image" src="https://github.com/user-attachments/assets/2ccd039e-6638-4f80-95b6-f369c268821a" />
+
  
 **`.env`** (project root, next to `package.json`; restart `npm run dev` after editing)
  
