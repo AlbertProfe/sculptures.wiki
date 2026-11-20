@@ -16,7 +16,9 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
  
 ## 1. Neon project
 
-<img width="1916" height="522" alt="image" src="https://github.com/user-attachments/assets/14e6cd07-35f2-4753-9718-3dbcc354fa22" />
+<img img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/14e6cd07-35f2-4753-9718-3dbcc354fa22" />
 
  
 1. In the Neon Console, create a **new project** (Stack-based Auth projects will not work for this guide).
@@ -30,7 +32,13 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
 <img alt="image"
   width="1051"
   style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/a31f1196-9922-4cbb-956c-590728cc4d1b" />
+<img img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/4bb5c5e1-efd3-4111-bdde-d559aaedf447" />
 
+<img img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/acaea8ef-430b-4688-88a7-270c6947b330" />
 
 
 ## 2. Create the table (Neon SQL Editor)
