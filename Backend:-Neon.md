@@ -4,7 +4,9 @@
 - [Neon: The backend for apps](https://neon.com/)
 - [neon-api-rest **branch**](https://github.com/AlbertProfe/sculptures/tree/neon-api-rest)
 
-<img width="1404" height="488" alt="image" src="https://github.com/user-attachments/assets/353dc7c0-0319-40e3-9ce3-0ea426776f7b" />
+<img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;"  src="https://github.com/user-attachments/assets/353dc7c0-0319-40e3-9ce3-0ea426776f7b" />
  
 Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anonymous access** (no sign-in), consumed from a React (Vite) app with `@neondatabase/neon-js`.
  
@@ -23,11 +25,19 @@ Sandbox setup: Neon Postgres + Data API (REST) + Managed Better Auth with **anon
      `https://ep-xxx.neonauth.<region>.aws.neon.tech/neondb/auth`
    - Add `http://localhost:5173` as a **trusted domain**.
 3. Open **Data API** and enable it with **Neon Auth** as the authentication option.
-   - Copy the **Data API URL**, e.g.
-     `https://ep-xxx.apirest.<region>.aws.neon.tech/neondb/rest/v1`
+   - Copy the **Data API URL**, e.g.: `https://ep-xxx.apirest.<region>.aws.neon.tech/neondb/rest/v1`
+     
+<img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/a31f1196-9922-4cbb-956c-590728cc4d1b" />
+
+
+
 ## 2. Create the table (Neon SQL Editor)
 
-<img width="1051" height="464" alt="image" src="https://github.com/user-attachments/assets/e3483165-f788-4ca2-add3-c385f8ab21ef" />
+<img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;"  src="https://github.com/user-attachments/assets/e3483165-f788-4ca2-add3-c385f8ab21ef" />
 
  
 ```sql
@@ -73,8 +83,12 @@ cd sculptures
 npm install @neondatabase/neon-js
 ```
 
-<img width="1321" height="703" alt="image" src="https://github.com/user-attachments/assets/4c4999c9-2e3f-4fa5-bf4c-1ebe94bcc7bd" />
-<img width="1325" height="373" alt="image" src="https://github.com/user-attachments/assets/2ccd039e-6638-4f80-95b6-f369c268821a" />
+<img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;"  src="https://github.com/user-attachments/assets/4c4999c9-2e3f-4fa5-bf4c-1ebe94bcc7bd" />
+<img alt="image"
+  width="1051"
+  style="max-width: 100%; height: auto;"  src="https://github.com/user-attachments/assets/2ccd039e-6638-4f80-95b6-f369c268821a" />
 
  
 **`.env`** (project root, next to `package.json`; restart `npm run dev` after editing)
