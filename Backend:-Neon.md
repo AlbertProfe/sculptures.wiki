@@ -81,6 +81,17 @@ GRANT SELECT ON public.sculptures TO anonymous;
 ALTER TABLE public.sculptures ENABLE ROW LEVEL SECURITY;
 CREATE POLICY "anon read sculptures" ON public.sculptures
   FOR SELECT TO anonymous USING (true);
+
+-- Grant insert, Update, Delete Sculpures to Anonymous
+GRANT USAGE ON SCHEMA public TO anonymous;
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.sculptures TO anonymous;
+GRANT USAGE, SELECT ON SEQUENCE public.sculptures_id_seq TO anonymous;
+
+-- Only if RLS is enabled on the table:
+CREATE POLICY "anon insert sculptures" ON public.sculptures FOR INSERT TO anonymous WITH CHECK (true);
+CREATE POLICY "anon update sculptures" ON public.sculptures FOR UPDATE TO anonymous USING (true) WITH CHECK (true);
+CREATE POLICY "anon delete sculptures" ON public.sculptures FOR DELETE TO anonymous USING (true);
+-- (the earlier SELECT policy stays)
 ```
  
 ## 3. React app
